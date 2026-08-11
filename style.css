@@ -1,0 +1,498 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: rgb(229, 218, 205);
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+section {
+    scroll-margin-top: 210px;
+    min-height: 500px;
+    padding-top: 30px;
+    margin-bottom: 50px;
+}
+
+
+#div1 {
+    background-color: rgb(46, 50, 50);
+    height: 200px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding: 0 150px;
+}
+
+
+a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: x-large;
+}
+
+
+a:hover {
+    background-color: brown;
+    color: rgb(46, 50, 50);
+}
+
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: auto;
+}
+
+
+.logo {
+    color: rgb(192, 54, 12);
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+#KY {
+    padding-left: 5px;
+}
+
+
+.sosyal-medya {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+
+.sosyal-medya img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: 40px;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: rgb(46, 50, 50);
+}
+
+
+h3 {
+    margin-bottom: 15px;
+}
+
+
+p {
+    text-indent: 30px;
+}
+
+
+/* ANASAYFA */
+
+.anasayfa-alani {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+
+#divanasayfa {
+    width: 100%;
+    max-width: 600px;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+    background-color: rgb(46, 50, 50);
+
+    border: 4px solid darkred;
+    border-radius: 20px;
+
+    margin-left: 20px;
+
+    color: white;
+}
+
+
+#tanıtım {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    font-size: 25px;
+
+    margin-left: 25px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+    padding: 20px;
+}
+
+
+#bilgi {
+    background-color: rgb(46, 50, 50);
+
+    width: 400px;
+    height: 300px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    margin-left: 100px;
+
+    border: 4px solid darkred;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+    box-sizing: border-box;
+
+    padding: 20px;
+}
+
+
+#bilgi p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+#bilgi ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    list-style: circle;
+
+    padding-left: 50px;
+}
+
+
+/* HAKKIMDA */
+
+.hakkimda-alani {
+    display: flex;
+    gap: 50px;
+
+    align-items: center;
+
+    padding: 20px 50px;
+}
+
+
+.hakkimda-yazi {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    border: 4px solid darkred;
+    border-radius: 20px;
+
+    width: 60%;
+
+    padding: 25px;
+}
+
+
+.hakkimda-yazi p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+.hakkimda-resim {
+    display: flex;
+    gap: 20px;
+}
+
+
+.hakkimda-resim img {
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    border: 4px solid darkred;
+}
+
+
+/* PROJELER */
+
+.proje-alani {
+    display: flex;
+
+    gap: 30px;
+
+    justify-content: center;
+
+    padding: 20px;
+}
+
+
+.proje-kutu {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    width: 30%;
+
+    min-height: 300px;
+
+    border: 4px solid darkred;
+
+    border-radius: 20px;
+
+    padding: 25px;
+}
+
+
+.proje-kutu h3 {
+    color: rgb(192, 54, 12);
+
+    font-size: 25px;
+
+    text-align: center;
+}
+
+
+.proje-kutu p {
+    font-size: 17px;
+
+    margin-bottom: 20px;
+}
+
+
+.proje-kutu a {
+    display: inline-block;
+
+    background-color: darkred;
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+
+.proje-kutu a:hover {
+    background-color: white;
+}
+
+
+/* SERTİFİKALAR */
+
+.sertifika-alani {
+    display: flex;
+
+    gap: 30px;
+
+    justify-content: center;
+
+    padding: 20px;
+}
+
+
+.sertifika-kutu {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    width: 30%;
+
+    min-height: 250px;
+
+    border: 4px solid darkred;
+
+    border-radius: 20px;
+
+    padding: 25px;
+}
+
+
+.sertifika-kutu h3 {
+    color: rgb(192, 54, 12);
+
+    text-align: center;
+
+    font-size: 23px;
+}
+
+
+.sertifika-kutu p {
+    margin-bottom: 20px;
+
+    font-size: 17px;
+}
+
+
+/* İLETİŞİM */
+
+.iletisim-alani {
+    display: flex;
+
+    gap: 40px;
+
+    justify-content: center;
+
+    padding: 20px;
+}
+
+
+.iletisim-bilgi {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    width: 40%;
+
+    border: 4px solid darkred;
+
+    border-radius: 20px;
+
+    padding: 30px;
+}
+
+
+.iletisim-bilgi h3 {
+    color: rgb(192, 54, 12);
+
+    font-size: 25px;
+}
+
+
+.iletisim-bilgi p {
+    margin-bottom: 20px;
+
+    font-size: 18px;
+}
+
+
+.iletisim-form {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    width: 40%;
+
+    border: 4px solid darkred;
+
+    border-radius: 20px;
+
+    padding: 30px;
+}
+
+
+.iletisim-form h3 {
+    color: rgb(192, 54, 12);
+
+    font-size: 25px;
+}
+
+
+form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+input,
+textarea {
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: none;
+
+    font-size: 16px;
+}
+
+
+textarea {
+    height: 120px;
+
+    resize: none;
+}
+
+
+button {
+    width: 120px;
+
+    padding: 12px;
+
+    margin-top: 10px;
+
+    background-color: darkred;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: rgb(192, 54, 12);
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: rgb(46, 50, 50);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 50px;
+}
+
+
+footer p {
+    text-indent: 0;
+}
